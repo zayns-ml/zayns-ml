@@ -17,7 +17,7 @@
 
 ---
 
-I'm a Computer Science graduate, Data Analyst and a Machine Learning engineer.
+I'm a Computer Science graduate, Data Analyst and Machine Learning Engineer.
 
 I've worked across different stages of the Machine Learning workflow, including data preprocessing, feature engineering, model development, training, evaluation, and hyperparameter tuning.
 
