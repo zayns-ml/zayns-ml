@@ -17,9 +17,9 @@
 
 ---
 
-I'm a Computer Science graduate and a machine learning engineer.
+I'm a Computer Science graduate and a Machine Learning engineer.
 
-I've worked across different stages of the machine learning workflow, including data preprocessing, feature engineering, model development, training, evaluation, and hyperparameter tuning.
+I've worked across different stages of the Machine Learning workflow, including data preprocessing, feature engineering, model development, training, evaluation, and hyperparameter tuning.
 
 I'm currently improving my Data Analysis skills while working towards specializing in MLOps.
 
