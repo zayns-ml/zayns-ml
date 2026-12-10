@@ -8,7 +8,7 @@
        alt="Zaynab's animated logo"/>
 </p>
 
-<h1 align="center">Hii, I'm Zaynab.</h1>
+<h1 align="center">Hii, I'm Zaynab</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=550&lines=Computer+Science+Graduate;Former+ML+Engineering+Intern;Aspiring+MLOps+Engineer" 
