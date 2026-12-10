@@ -33,7 +33,7 @@ I'm currently improving my Data Analysis skills while working towards specializi
 
 ---
 
-* Programming & Data:
+* Programming & Data Analysis:
 
 ![PYTHON](https://img.shields.io/badge/PYTHON-16364D?style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-1D4E78?style=for-the-badge)
