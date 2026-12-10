@@ -17,13 +17,6 @@
 
 ---
 
-<!-- ========================================= -->
-<!--                 ABOUT ME                  -->
-<!-- ========================================= -->
-
-</p>
-<h2> About me</h2>
-
 I'm a Computer Science graduate with hands-on experience in Machine Learning Engineering.
 
 I've worked across different stages of the machine learning workflow, including data preprocessing, feature engineering, model development, training, evaluation, and hyperparameter tuning.
