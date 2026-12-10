@@ -3,7 +3,7 @@
 <!-- ========================================= -->
 
 <p align="center">
-  <img src="./assets/logo-animation.gif"
+  <img src="./assets/Logo-animation.gif"
        width="220"
        alt="Zaynab's animated logo"/>
 </p>
