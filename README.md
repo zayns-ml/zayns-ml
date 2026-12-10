@@ -21,7 +21,7 @@ I'm a Computer Science graduate with hands-on experience in Machine Learning Eng
 
 I've worked across different stages of the machine learning workflow, including data preprocessing, feature engineering, model development, training, evaluation, and hyperparameter tuning.
 
-I'm currently strengthening my foundations in Data Analysis to deepen my understanding of data, while gradually building towards my long-term goal of specializing in MLOps.
+I'm currently strengthening my foundations in Data Analysis to deepen my understanding of data, while working towards specializing in MLOps.
 
 ---
 
@@ -29,7 +29,8 @@ I'm currently strengthening my foundations in Data Analysis to deepen my underst
 <!--             TOOLS & TECHNOLOGIES          -->
 <!-- ========================================= -->
 
-<h2> TECH STACK</h2>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FFA500&width=435&lines=%3C%2F%3E+TECH+STACK)](https://git.io/typing-svg)
 
 ##### 🟠 PROGRAMMING & DATA ANALYSIS
 
