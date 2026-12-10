@@ -24,14 +24,13 @@ I've worked across different stages of the machine learning workflow, including 
 I'm currently improving my Data Analysis skills while working towards specializing in MLOps.
 
 ---
+---
 
 <!-- ========================================= -->
 <!--             TOOLS & TECHNOLOGIES          -->
 <!-- ========================================= -->
 
 ## <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=FF7A1A&vCenter=true&repeat=true&width=320&lines=%3C%2F%3E+TECH+STACK" alt="</> TECH STACK" />
-
----
 
 * Programming & Data Analysis:
 
