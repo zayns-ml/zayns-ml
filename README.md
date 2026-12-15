@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="./assets/Logo-animation.gif"
-       width="50%"
+       width="70%"
        alt="Zaynab's animated logo"/>
 </p>
 
